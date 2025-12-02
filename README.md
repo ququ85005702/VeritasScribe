@@ -63,6 +63,22 @@ pip install -r requirements.txt
 - 安装时**必须勾选**中文语言包 (Chinese Simplified)
 - 如安装在自定义路径，请修改代码中的路径设置
 
+#### 3. 下载翻译模型
+
+由于 GitHub 文件大小限制，翻译模型需要单独下载。请在项目根目录下执行以下命令：
+
+**官方源：**
+```bash
+git clone https://huggingface.co/alirezamsh/small100
+```
+
+**国内镜像源（推荐）：**
+```bash
+git clone https://hf-mirror.com/alirezamsh/small100
+```
+
+下载完成后，确保 `small100/` 文件夹与 `main.py` 在同一目录下。模型大小约 4GB，请确保有足够的存储空间和网络带宽。
+
 #### 4. 启动应用
 
 ```bash
@@ -213,7 +229,7 @@ OCR 支持三级语言回退：
 
 ```bash
 # 克隆项目
-git clone https://github.com/your-repo/VeritasScribe.git
+git clone https://github.com/ququ85005702/VeritasScribe.git
 cd VeritasScribe
 
 # 检查环境
